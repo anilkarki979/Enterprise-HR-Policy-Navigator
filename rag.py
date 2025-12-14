@@ -15,7 +15,6 @@ AWS_REGION = os.getenv("AWS_REGION") or "us-east-1"
 EMBED_MODEL_ID = os.getenv("BEDROCK_EMBED_MODEL_ID", "amazon.titan-embed-text-v2:0")
 CHAT_MODEL_ID = os.getenv("BEDROCK_CHAT_MODEL_ID", "amazon.nova-lite-v1:0")
 
-# --- CHANGE 2: Updated PDO Prompt for HR Policy Navigator ---
 PROMPT = ChatPromptTemplate.from_messages([
     ("system",
       "You are a friendly, precise, and authoritative **Enterprise HR Policy Navigator**.\n"
